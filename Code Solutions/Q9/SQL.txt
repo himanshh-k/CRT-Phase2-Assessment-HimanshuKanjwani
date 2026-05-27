@@ -1,0 +1,4 @@
+-- SQL: second highest salary using subquery
+SELECT MAX(salary)
+FROM employees
+WHERE salary < (SELECT MAX(salary) FROM employees);
